@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ararat | Кофейня и десерты</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top">Ararat</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav__link" href="#about">О нас</a>
+          <a class="nav__link" href="#menu">Меню</a>
+          <a class="nav__link" href="#gallery">Галерея</a>
+          <a class="nav__link" href="#contacts">Контакты</a>
+        </nav>
+        <div class="header__cta">
+          <a class="btn" href="#booking">Забронировать стол</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="bean bean--hero" src="icon/bean.png" alt="" aria-hidden="true" />
+        <div class="container hero__inner">
+          <article class="hero__content">
+            <h1 class="hero__title">Ararat</h1>
+            <p class="hero__subtitle">Кофейня со свежей выпечкой и уютной атмосферой</p>
+            <a class="btn" href="#menu">Смотреть меню</a>
+          </article>
+          <aside class="hero__media">
+            <img src="pinterest/d068cceb2ac7527c3491e3813aaad558.jpg" alt="Интерьер кофейни Ararat" />
+          </aside>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <img class="bean bean--about" src="icon/bean.png" alt="" aria-hidden="true" />
+        <div class="container about__inner">
+          <article class="about__media">
+            <img src="pinterest/846d7dfab6bfc723e369f7700f01a5a5.jpg" alt="Зал кофейни с зелеными акцентами" />
+          </article>
+          <article class="about__content">
+            <h2 class="section-title">О нас</h2>
+            <p>
+              Ararat - кофейня, где классические рецепты сочетаются с современной подачей и авторскими десертами.
+            </p>
+            <p>
+              Мы готовим напитки на отборном зерне, уделяем внимание деталям и создаем спокойное пространство для встреч.
+            </p>
+            <p>
+              Наша команда делает ставку на качество продуктов, сезонное меню и теплый сервис каждый день.
+            </p>
+            <div class="about__features">
+              <article class="feature-card">
+                <h3>Свежие ингредиенты</h3>
+                <p>Ежедневные поставки зерна и десертов.</p>
+              </article>
+              <article class="feature-card">
+                <h3>Быстрое обслуживание</h3>
+                <p>Комфортная посадка и короткое время ожидания.</p>
+              </article>
+              <article class="feature-card">
+                <h3>Живая атмосфера</h3>
+                <p>Уютный интерьер и спокойная музыка.</p>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu" id="menu">
+        <img class="bean bean--menu" src="icon/bean.png" alt="" aria-hidden="true" />
+        <div class="container">
+          <h2 class="section-title">Меню</h2>
+
+          <article class="menu__category">
+            <h3 class="menu__title">Кофе</h3>
+            <div class="cards-grid">
+              <article class="product-card">
+                <img src="infograf/espresso.png" alt="Эспрессо" />
+                <h4>Эспрессо</h4>
+                <p>Крепкий насыщенный кофе, 30 мл.</p>
+                <p class="product-card__meta">30 мл</p>
+                <p class="product-card__price">160 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/latte.png" alt="Латте" />
+                <h4>Латте</h4>
+                <p>Эспрессо с молоком и мягкой пенкой.</p>
+                <p class="product-card__meta">300 мл</p>
+                <p class="product-card__price">240 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/mocha.png" alt="Мокка" />
+                <h4>Мокка</h4>
+                <p>Шоколадный акцент и бархатная текстура.</p>
+                <p class="product-card__meta">280 мл</p>
+                <p class="product-card__price">260 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/flat white.png" alt="Флэт уайт" />
+                <h4>Флэт уайт</h4>
+                <p>Сбалансированный кофе и шелковистое молоко.</p>
+                <p class="product-card__meta">220 мл</p>
+                <p class="product-card__price">250 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/cappuccino.png" alt="Капучино" />
+                <h4>Капучино</h4>
+                <p>Классика с плотной молочной пеной.</p>
+                <p class="product-card__meta">250 мл</p>
+                <p class="product-card__price">230 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+            </div>
+          </article>
+
+          <article class="menu__category">
+            <h3 class="menu__title">Десерты</h3>
+            <div class="cards-grid">
+              <article class="product-card">
+                <img src="infograf/dessert/macarons.png" alt="Макарон" />
+                <h4>Макарон</h4>
+                <p>Миндальное печенье с кремовой начинкой.</p>
+                <p class="product-card__meta">65 г</p>
+                <p class="product-card__price">190 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/dessert/chocolate muse.png" alt="Шоколадный мусс" />
+                <h4>Шоколадный мусс</h4>
+                <p>Нежный мусс с темным шоколадом.</p>
+                <p class="product-card__meta">140 г</p>
+                <p class="product-card__price">320 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/dessert/strawberry cheesecake.png" alt="Клубничный чизкейк" />
+                <h4>Клубничный чизкейк</h4>
+                <p>Сливочный вкус и ягодный соус.</p>
+                <p class="product-card__meta">170 г</p>
+                <p class="product-card__price">350 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/dessert/Tiramisu.png" alt="Тирамису" />
+                <h4>Тирамису</h4>
+                <p>Воздушный крем и кофейный бисквит.</p>
+                <p class="product-card__meta">180 г</p>
+                <p class="product-card__price">360 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+              <article class="product-card">
+                <img src="infograf/dessert/Lemon Icebox Pie Creamy Dessert.png" alt="Лимонный тарт" />
+                <h4>Лимонный тарт</h4>
+                <p>Легкая кислинка и кремовая текстура.</p>
+                <p class="product-card__meta">150 г</p>
+                <p class="product-card__price">330 р</p>
+                <button class="icon-btn" type="button">+</button>
+              </article>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <img class="bean bean--gallery" src="icon/bean.png" alt="" aria-hidden="true" />
+        <div class="container">
+          <h2 class="section-title">Галерея</h2>
+          <div class="gallery-grid">
+            <img src="pinterest/846d7dfab6bfc723e369f7700f01a5a5.jpg" alt="Интерьер кофейни с темно-зелеными стенами" />
+            <img src="pinterest/d068cceb2ac7527c3491e3813aaad558.jpg" alt="Светлый зал пекарни с витриной" />
+            <img src="pinterest/c9c4e0559968c1bac4e41683cb0af070.jpg" alt="Кофейная станция и полки с зерном" />
+            <img src="pinterest/d8e53de1fbe738031a2e4fbb54998a05.jpg" alt="Современный зал кофейни в теплых тонах" />
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <img class="bean bean--booking" src="icon/bean.png" alt="" aria-hidden="true" />
+        <div class="container">
+          <h2 class="section-title">Бронирование</h2>
+          <form class="booking-form">
+            <label>
+              Имя
+              <input type="text" name="name" placeholder="Введите имя" required />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </label>
+            <label>
+              Дата
+              <input type="date" name="date" />
+            </label>
+            <label>
+              Время
+              <input type="time" name="time" />
+            </label>
+            <label>
+              Количество персон
+              <select name="guests">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </label>
+            <button class="btn" type="submit">Забронировать</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <img class="bean bean--footer" src="icon/bean.png" alt="" aria-hidden="true" />
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <a class="logo" href="#top">Ararat</a>
+          <p class="footer__note">Кофейня и десерты каждый день</p>
+        </div>
+        <div class="footer__grid">
+          <div class="footer__contacts">
+            <p>г. Чита, ул. Пушкина, 10</p>
+            <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+            <a href="mailto:ararat@gm.com">ararat@gm.com</a>
+            <p>Пн-Пт: 10:00 - 22:00</p>
+          </div>
+          <nav class="footer__links" aria-label="Навигация в подвале">
+            <a href="#about">О нас</a>
+            <a href="#menu">Меню</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#booking">Бронирование</a>
+          </nav>
+          <div class="footer__socials">
+            <a href="#" aria-label="Ararat в Telegram">
+              <img src="infograf/tg.png" alt="Telegram" />
+            </a>
+            <a href="#" aria-label="Ararat в VK">
+              <img src="infograf/vk.png" alt="VK" />
+            </a>
+            <a href="#" aria-label="Ararat в Instagram">
+              <img src="infograf/insta.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+        <p class="footer__copy">© 2026 Ararat. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
